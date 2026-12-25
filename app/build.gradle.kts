@@ -9,7 +9,6 @@ android {
     compileSdk {
         version = release(37)
     }
-
     defaultConfig {
         applicationId = "com.example.myfirebase"
         minSdk = 24
